@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+
+# 세이브 파일
+save_data.json
+save_data.json.*
